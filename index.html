@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="林伟涵作品集：手机端单视频播放与进度跳转测试。">
+  <title>林伟涵 · 视频访问测试</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="test.css">
+  <script src="config.js" defer></script>
+  <script src="test.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">林伟涵 <small>WEIHAN LIN</small></span><span class="badge">单视频测试</span></header>
+    <p class="eyebrow">PORTFOLIO / PLAYBACK TEST</p>
+    <h1>看看视频，<br>在手机上是否顺畅。</h1>
+    <p class="intro">先用一部较大的作品测试加载和进度跳转。请分别在 Wi-Fi 和手机流量下试播，留意是否需要等待、拖动后能否继续播放。</p>
+    <section class="player-card" aria-labelledby="video-title">
+      <div class="video-wrap"><video id="video" controls playsinline preload="none" poster="poster.webp" aria-label="原汁机操作演示英语版"></video></div>
+      <div class="player-info">
+        <div><p class="eyebrow">FILM / ENGLISH</p><h2 id="video-title">原汁机操作演示 · 英语版</h2><p class="muted">约 2 分钟 · 60.2 MB · 保留网页优化版画质</p></div>
+        <button id="play" class="primary" disabled>播放视频</button>
+      </div>
+      <p id="status" role="status" aria-live="polite">正在读取测试配置…</p>
+      <div class="seek-tools" aria-label="进度跳转测试">
+        <button data-seek="0.25" disabled>跳到 25%</button><button data-seek="0.5" disabled>跳到 50%</button><button data-seek="0.75" disabled>跳到 75%</button>
+      </div>
+      <p class="muted hint">也请直接点击或拖动播放器的进度条，并尝试横屏和全屏。</p>
+    </section>
+    <section class="results" aria-label="本次播放记录">
+      <div><span>首次播放等待</span><strong id="first-frame">—</strong></div>
+      <div><span>播放中缓冲次数</span><strong id="buffer-count">0</strong></div>
+      <div><span>进度跳转支持</span><strong id="range-result">待检查</strong></div>
+    </section>
+    <p id="diagnostic" class="muted diagnostic">页面打开时不会下载完整视频；点击播放后才开始加载。</p>
+    <footer>页面托管于 GitHub Pages · 视频托管于 Cloudflare R2<br>本页用于单视频测试，通过后再迁移完整作品集。</footer>
+  </main>
+</body>
+</html>

@@ -368,7 +368,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;
   .hero-edition { font-size: 10px; letter-spacing: 0; }
   .hero-layout { padding: 64px 0 56px; }
   .hero-copy { grid-template-columns: 1fr; gap: 46px; }
-  .hero h1 { margin-left: -4px; font-size: clamp(68px, 17vw, 128px); }
+  .hero h1 { margin-left: -4px; font-size: clamp(60px, 17vw, 128px); }
   .hero-statement { font-size: 22px; }
   .hero-description { margin-top: 17px; font-size: 13px; }
   .hero-intro .text-link { margin-top: 21px; font-size: 13px; }

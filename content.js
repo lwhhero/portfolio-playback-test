@@ -312,11 +312,11 @@ window.PORTFOLIO = {
       "english": "OD42AK827",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-oven.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-oven.mp4",
+      "cover": "assets/clean-covers-20261207--clip-oven.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-oven-clean-20261207.mp4",
       "duration": "00:08",
       "description": "从加热部件切入，用旋转的光线呈现烤箱内的热流。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-oven.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-oven-clean-20261207.mp4"
     },
     {
       "id": "clip-c14-2",
@@ -325,11 +325,11 @@ window.PORTFOLIO = {
       "english": "C14-2",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c14-2.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c14-2.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c14-2.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c14-2-clean-20261207.mp4",
       "duration": "00:03",
       "description": "镜头沿刀面移动，聚焦刀身上的刻纹与金属反光。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c14-2.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c14-2-clean-20261207.mp4"
     },
     {
       "id": "clip-blender",
@@ -338,11 +338,11 @@ window.PORTFOLIO = {
       "english": "BLENDER",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-blender.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-blender.mp4",
+      "cover": "assets/clean-covers-20261207--clip-blender.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-blender-clean-20261207.mp4",
       "duration": "00:03",
       "description": "透明杯体与底部组件分离，展示各部件的装配关系。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-blender.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-blender-clean-20261207.mp4"
     },
     {
       "id": "clip-c2-1",
@@ -351,11 +351,11 @@ window.PORTFOLIO = {
       "english": "C2-1",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c2-1.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c2-1.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c2-1.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c2-1-clean-20261207.mp4",
       "duration": "00:03",
       "description": "用窄幅高光勾勒锅盖、锅身与手柄的轮廓。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c2-1.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c2-1-clean-20261207.mp4"
     },
     {
       "id": "clip-live-composite",
@@ -364,11 +364,11 @@ window.PORTFOLIO = {
       "english": "LIVE ACTION COMPOSITE",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-live-composite.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-live-composite.mp4",
+      "cover": "assets/clean-covers-20261207--clip-live-composite.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-live-composite-clean-20261207.mp4",
       "duration": "00:04",
       "description": "从内部结构切换到厨房台面上的产品全貌。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-live-composite.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-live-composite-clean-20261207.mp4"
     },
     {
       "id": "clip-slush",
@@ -377,11 +377,11 @@ window.PORTFOLIO = {
       "english": "SLUSH",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-slush.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-slush.mp4",
+      "cover": "assets/clean-covers-20261207--clip-slush.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-slush-clean-20261207.mp4",
       "duration": "00:07",
       "description": "透过杯壁观察冰块与绿色液体在搅拌中的变化。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-slush.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-slush-clean-20261207.mp4"
     },
     {
       "id": "clip-sfs03-15",
@@ -390,11 +390,11 @@ window.PORTFOLIO = {
       "english": "SFS03-15",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-sfs03-15.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-sfs03-15.mp4",
+      "cover": "assets/clean-covers-20261207--clip-sfs03-15.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-sfs03-15-clean-20261207.mp4",
       "duration": "00:04",
       "description": "以侧面和正面视角呈现梳齿的轮廓与红色亮光。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-sfs03-15.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-sfs03-15-clean-20261207.mp4"
     },
     {
       "id": "clip-c1-c2",
@@ -403,11 +403,11 @@ window.PORTFOLIO = {
       "english": "C1 + C2",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c1-c2.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-c2.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c1-c2.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-c2-clean-20261207.mp4",
       "duration": "00:10",
       "description": "镜头由杯身延伸至内部，展示透明结构与旋转动态。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-c2.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-c2-clean-20261207.mp4"
     },
     {
       "id": "clip-c1-1",
@@ -416,11 +416,11 @@ window.PORTFOLIO = {
       "english": "C1-1",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c1-1.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-1.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c1-1.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-1-clean-20261207.mp4",
       "duration": "00:04",
       "description": "从产品全貌推向局部，展示金属表面的细密纹理。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-1.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-1-clean-20261207.mp4"
     },
     {
       "id": "clip-antibacterial",
@@ -429,11 +429,11 @@ window.PORTFOLIO = {
       "english": "ANTIBACTERIAL",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-antibacterial.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-antibacterial.mp4",
+      "cover": "assets/clean-covers-20261207--clip-antibacterial.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-antibacterial-clean-20261207.mp4",
       "duration": "00:03",
       "description": "以锅面上方的网状保护层演示抗菌概念。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-antibacterial.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-antibacterial-clean-20261207.mp4"
     },
     {
       "id": "clip-c9-6",
@@ -442,11 +442,11 @@ window.PORTFOLIO = {
       "english": "C9-6",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c9-6.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c9-6.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c9-6.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c9-6-clean-20261207.mp4",
       "duration": "00:02",
       "description": "低机位贴近锅面，展示食材与凹凸纹理的接触。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c9-6.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c9-6-clean-20261207.mp4"
     },
     {
       "id": "clip-shot-c1-4",
@@ -455,11 +455,11 @@ window.PORTFOLIO = {
       "english": "C1-4",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-shot-c1-4.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-shot-c1-4.mp4",
+      "cover": "assets/clean-covers-20261207--clip-shot-c1-4.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-shot-c1-4-clean-20261207.mp4",
       "duration": "00:03",
       "description": "剖开展示材料表层与内部颗粒的关系。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-shot-c1-4.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-shot-c1-4-clean-20261207.mp4"
     },
     {
       "id": "clip-c8-2",
@@ -468,11 +468,11 @@ window.PORTFOLIO = {
       "english": "C8-2",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c8-2.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c8-2.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c8-2.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c8-2-clean-20261207.mp4",
       "duration": "00:03",
       "description": "金色液体沿表面的凹凸纹理流动。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c8-2.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c8-2-clean-20261207.mp4"
     },
     {
       "id": "clip-sequence-2",
@@ -481,11 +481,11 @@ window.PORTFOLIO = {
       "english": "SEQUENCE 02",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-sequence-2.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-sequence-2.mp4",
+      "cover": "assets/clean-covers-20261207--clip-sequence-2.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-sequence-2-clean-20261207.mp4",
       "duration": "00:11",
       "description": "通过金属刃口、连接处与手柄的特写呈现开合动作。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-sequence-2.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-sequence-2-clean-20261207.mp4"
     },
     {
       "id": "clip-c6-4",
@@ -494,11 +494,11 @@ window.PORTFOLIO = {
       "english": "C6-4",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c6-4.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c6-4.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c6-4.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c6-4-clean-20261207.mp4",
       "duration": "00:02",
       "description": "以近距离光影展示金属表面的凹陷与起伏。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c6-4.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c6-4-clean-20261207.mp4"
     },
     {
       "id": "clip-c1-10",
@@ -507,11 +507,11 @@ window.PORTFOLIO = {
       "english": "C1-10",
       "category": "3d-clips",
       "categoryLabel": "三维片段",
-      "cover": "assets/clips--clip-c1-10.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-10.mp4",
+      "cover": "assets/clean-covers-20261207--clip-c1-10.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/clip-c1-10-clean-20261207.mp4",
       "duration": "00:02",
       "description": "将组件逐层分开，再呈现上下叠放的组合关系。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-10.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/clip-c1-10-clean-20261207.mp4"
     },
     {
       "id": "edit-dreame-sj60",
@@ -520,11 +520,11 @@ window.PORTFOLIO = {
       "english": "DREAME SJ60",
       "category": "editing",
       "categoryLabel": "拍摄剪辑",
-      "cover": "assets/editing--edit-dreame-sj60.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-dreame-sj60.mp4",
+      "cover": "assets/clean-covers-20261207--edit-dreame-sj60.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-dreame-sj60-clean-20261207.mp4",
       "duration": "01:03",
       "description": "Dreame SJ60 慢榨原汁机影片。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-dreame-sj60.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-dreame-sj60-clean-20261207.mp4"
     },
     {
       "id": "edit-supor-stew",
@@ -533,11 +533,11 @@ window.PORTFOLIO = {
       "english": "SUPOR DZ25YV900",
       "category": "editing",
       "categoryLabel": "拍摄剪辑",
-      "cover": "assets/editing--edit-supor-stew.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-stew.mp4",
+      "cover": "assets/clean-covers-20261207--edit-supor-stew.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-stew-clean-20261207.mp4",
       "duration": "00:57",
       "description": "苏泊尔电炖盅影片。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-stew.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-stew-clean-20261207.mp4"
     },
     {
       "id": "edit-supor-humidifier",
@@ -546,11 +546,11 @@ window.PORTFOLIO = {
       "english": "SUPOR EHLN-60F",
       "category": "editing",
       "categoryLabel": "拍摄剪辑",
-      "cover": "assets/editing--edit-supor-humidifier.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-humidifier.mp4",
+      "cover": "assets/clean-covers-20261207--edit-supor-humidifier.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-humidifier-clean-20261207.mp4",
       "duration": "01:59",
       "description": "苏泊尔加湿器操作演示影片。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-humidifier.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-humidifier-clean-20261207.mp4"
     },
     {
       "id": "edit-supor-air-fryer",
@@ -559,11 +559,11 @@ window.PORTFOLIO = {
       "english": "SUPOR 821D",
       "category": "editing",
       "categoryLabel": "拍摄剪辑",
-      "cover": "assets/editing--edit-supor-air-fryer.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-air-fryer.mp4",
+      "cover": "assets/clean-covers-20261207--edit-supor-air-fryer.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-supor-air-fryer-clean-20261207.mp4",
       "duration": "00:53",
       "description": "苏泊尔空气炸锅影片。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-air-fryer.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-supor-air-fryer-clean-20261207.mp4"
     },
     {
       "id": "edit-american-english",
@@ -572,327 +572,11 @@ window.PORTFOLIO = {
       "english": "JUICER / ENGLISH",
       "category": "editing",
       "categoryLabel": "拍摄剪辑",
-      "cover": "assets/editing--edit-american-english.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-american-english.mp4",
+      "cover": "assets/clean-covers-20261207--edit-american-english.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/edit-american-english-clean-20261207.mp4",
       "duration": "02:01",
       "description": "原汁机操作演示 · 英语版影片。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-american-english.mp4"
-    },
-    {
-      "id": "graphic-titanium",
-      "watermark": "集界传媒",
-      "title": "钛钢材质表现",
-      "subject": "钛钢",
-      "english": "TITANIUM",
-      "category": "graphic",
-      "categoryLabel": "平面",
-      "cover": "assets/graphic-watermarked-strong--graphic-titanium-cover.svg",
-      "images": [
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-titanium--01.svg",
-          "width": 1580,
-          "height": 3000,
-          "alt": "钛钢材质表现 · 02钛钢_00001"
-        }
-      ],
-      "description": "产品视觉设计。"
-    },
-    {
-      "id": "graphic-product-upgrade",
-      "watermark": "集界传媒",
-      "title": "产品升级展示",
-      "subject": "产品视觉",
-      "english": "PRODUCT UPGRADE",
-      "category": "graphic",
-      "categoryLabel": "平面",
-      "cover": "assets/graphic-watermarked-strong--graphic-product-upgrade-cover.svg",
-      "images": [
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-product-upgrade--01.svg",
-          "width": 1600,
-          "height": 3000,
-          "alt": "产品升级展示 · 0922-升级图01套版1_00001"
-        }
-      ],
-      "description": "产品视觉设计。"
-    },
-    {
-      "id": "graphic-joyoung-main",
-      "watermark": "九阳",
-      "title": "九阳洗地机 · 主图",
-      "subject": "电商主图",
-      "english": "JOYOUNG / KEY VISUALS",
-      "category": "graphic",
-      "categoryLabel": "平面",
-      "cover": "assets/graphic-watermarked-strong--graphic-joyoung-main-cover.svg",
-      "images": [
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-main--01.svg",
-          "width": 750,
-          "height": 1000,
-          "alt": "九阳洗地机 · 主图 · 主图-01"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-main--02.svg",
-          "width": 750,
-          "height": 1000,
-          "alt": "九阳洗地机 · 主图 · 主图-02"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-main--03.svg",
-          "width": 750,
-          "height": 1000,
-          "alt": "九阳洗地机 · 主图 · 主图-03"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-main--04.svg",
-          "width": 750,
-          "height": 1000,
-          "alt": "九阳洗地机 · 主图 · 主图-04"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-main--05.svg",
-          "width": 750,
-          "height": 1000,
-          "alt": "九阳洗地机 · 主图 · 主图-05"
-        }
-      ],
-      "description": "5 张图片，按原文件编号顺序展示。"
-    },
-    {
-      "id": "graphic-joyoung-detail",
-      "watermark": "九阳",
-      "title": "九阳洗地机 · 详情页",
-      "subject": "电商详情页",
-      "english": "JOYOUNG / PRODUCT DETAILS",
-      "category": "graphic",
-      "categoryLabel": "平面",
-      "cover": "assets/graphic-watermarked-strong--graphic-joyoung-detail-cover.svg",
-      "images": [
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--01.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-01"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--02.svg",
-          "width": 1500,
-          "height": 692,
-          "alt": "九阳洗地机 · 详情页 · 详情-02"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--03.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-03"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--04.svg",
-          "width": 1500,
-          "height": 849,
-          "alt": "九阳洗地机 · 详情页 · 详情-04"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--05.svg",
-          "width": 790,
-          "height": 827,
-          "alt": "九阳洗地机 · 详情页 · 详情-05"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--06.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-06"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--07.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-07"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--08.svg",
-          "width": 1500,
-          "height": 264,
-          "alt": "九阳洗地机 · 详情页 · 详情-08"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--09.svg",
-          "width": 790,
-          "height": 997,
-          "alt": "九阳洗地机 · 详情页 · 详情-09"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--10.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-10"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--11.svg",
-          "width": 1500,
-          "height": 2318,
-          "alt": "九阳洗地机 · 详情页 · 详情-11"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--12.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-12"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--13.svg",
-          "width": 1500,
-          "height": 1611,
-          "alt": "九阳洗地机 · 详情页 · 详情-13"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--14.svg",
-          "width": 742,
-          "height": 1111,
-          "alt": "九阳洗地机 · 详情页 · 详情-14"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--15.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-15"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--16.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-16"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--17.svg",
-          "width": 1500,
-          "height": 349,
-          "alt": "九阳洗地机 · 详情页 · 详情-17"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--18.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-18"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--19.svg",
-          "width": 1500,
-          "height": 859,
-          "alt": "九阳洗地机 · 详情页 · 详情-19"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--20.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-20"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--21.svg",
-          "width": 1500,
-          "height": 888,
-          "alt": "九阳洗地机 · 详情页 · 详情-21"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--22.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-22"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--23.svg",
-          "width": 1500,
-          "height": 1558,
-          "alt": "九阳洗地机 · 详情页 · 详情-23"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--24.svg",
-          "width": 788,
-          "height": 969,
-          "alt": "九阳洗地机 · 详情页 · 详情-24"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--25.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-25"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--26.svg",
-          "width": 1500,
-          "height": 673,
-          "alt": "九阳洗地机 · 详情页 · 详情-26"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--27.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-27"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--28.svg",
-          "width": 1500,
-          "height": 847,
-          "alt": "九阳洗地机 · 详情页 · 详情-28"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--29.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-29"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--30.svg",
-          "width": 1500,
-          "height": 651,
-          "alt": "九阳洗地机 · 详情页 · 详情-30"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--31.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-31"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--32.svg",
-          "width": 1500,
-          "height": 673,
-          "alt": "九阳洗地机 · 详情页 · 详情-32"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--33.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-33"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--34.svg",
-          "width": 1500,
-          "height": 1113,
-          "alt": "九阳洗地机 · 详情页 · 详情-34"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--35.svg",
-          "width": 1500,
-          "height": 2322,
-          "alt": "九阳洗地机 · 详情页 · 详情-35"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--36.svg",
-          "width": 1500,
-          "height": 1623,
-          "alt": "九阳洗地机 · 详情页 · 详情-36"
-        },
-        {
-          "src": "assets/graphic-watermarked-strong--graphic-joyoung-detail--37.svg",
-          "width": 790,
-          "height": 859,
-          "alt": "九阳洗地机 · 详情页 · 详情-37"
-        }
-      ],
-      "description": "37 张图片，按原文件编号顺序展示。"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/edit-american-english-clean-20261207.mp4"
     },
     {
       "id": "ai-perfume",
@@ -901,11 +585,11 @@ window.PORTFOLIO = {
       "english": "PERFUME / AI FILM",
       "category": "ai",
       "categoryLabel": "AI作品",
-      "cover": "assets/ai--ai-perfume-practice-test.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-perfume.mp4",
+      "cover": "assets/clean-covers-20261207--ai-perfume.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-perfume-clean-20261207.mp4",
       "duration": "00:18",
       "description": "香水产品 AI 影像练习。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-perfume.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-perfume-clean-20261207.mp4"
     },
     {
       "id": "ai-eyewear",
@@ -914,11 +598,11 @@ window.PORTFOLIO = {
       "english": "EYEWEAR / AI FILM",
       "category": "ai",
       "categoryLabel": "AI作品",
-      "cover": "assets/ai--ai-eyewear-practice-test.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-eyewear.mp4",
+      "cover": "assets/clean-covers-20261207--ai-eyewear.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-eyewear-clean-20261207.mp4",
       "duration": "00:12",
       "description": "眼镜产品 AI 影像练习。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-eyewear.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-eyewear-clean-20261207.mp4"
     },
     {
       "id": "ai-speaker",
@@ -927,11 +611,11 @@ window.PORTFOLIO = {
       "english": "SPEAKER / AI FILM",
       "category": "ai",
       "categoryLabel": "AI作品",
-      "cover": "assets/ai--ai-speaker-practice-test.webp",
-      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-speaker.mp4",
+      "cover": "assets/clean-covers-20261207--ai-speaker.webp",
+      "videoSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/web-videos/ai-speaker-clean-20261207.mp4",
       "duration": "00:17",
       "description": "音箱产品 AI 影像练习。",
-      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-speaker.mp4"
+      "previewSrc": "https://pub-a64db1771236497b91d332dbd12d1a2a.r2.dev/video-previews/ai-speaker-clean-20261207.mp4"
     }
   ]
 };
